@@ -1011,6 +1011,11 @@ require('lazy').setup({
       lazy = '💤 ',
     },
   },
+
+  {
+    'numToStr/Comment.nvim',
+    opts = {},
+  },
 })
 
 -- My Changes Start here
